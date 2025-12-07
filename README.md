@@ -200,10 +200,6 @@ This project is open source and available under the MIT License.
 - Dataset: Kay, K. N., Naselaris, T., Prenger, R. J., & Gallant, J. L. (2008). *Identifying natural images from human brain activity*. Nature, 452(7185), 352-355.
 - AlexNet: Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). *ImageNet classification with deep convolutional neural networks*. NIPS.
 
-## 📧 Contact
-
-For questions or suggestions, please open an issue on [GitHub](https://github.com/Siavash-Mortaz/brain-image-decoding).
-
 ---
 
 **Note**: This project is for research and educational purposes. The models are trained on a specific dataset and may not generalize to other brain imaging data without retraining.

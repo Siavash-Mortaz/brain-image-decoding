@@ -48,6 +48,11 @@ results/
 *.jpg
 *.pdf
 
+# Allow docs folder content
+!docs/**/*.pdf
+!docs/**/*.jpg
+!docs/**/*.png
+
 # IDE
 .vscode/
 .idea/
